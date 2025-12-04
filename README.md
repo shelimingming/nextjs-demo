@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 数据可视化仪表板
 
-## Getting Started
+一个现代化的、功能丰富的数据可视化仪表板项目，使用最新的前端技术栈构建。
 
-First, run the development server:
+## ✨ 特性
+
+- 🎨 **现代化设计** - 使用 Tailwind CSS 构建的优雅 UI
+- 🎭 **流畅动画** - 基于 Framer Motion 的丝滑动画效果
+- 📊 **数据可视化** - 使用 Recharts 实现多种图表类型（折线图、柱状图、面积图、饼图）
+- 🎯 **组件化架构** - 基于 shadcn/ui 设计系统的可复用组件
+- 📱 **响应式设计** - 完美适配各种设备尺寸
+- 🌙 **深色模式支持** - 自动适配系统主题
+- ⚡ **高性能** - Next.js 16 最新特性，优化性能
+
+## 🛠️ 技术栈
+
+- **框架**: Next.js 16 (App Router)
+- **语言**: TypeScript
+- **样式**: Tailwind CSS 4
+- **动画**: Framer Motion
+- **图表**: Recharts
+- **UI 组件**: shadcn/ui (自定义实现)
+- **图标**: Lucide React
+
+## 📦 安装
 
 ```bash
+# 安装依赖
+npm install
+
+# 启动开发服务器
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 构建生产版本
+npm run build
+
+# 启动生产服务器
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎯 项目结构
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+front-test/
+├── app/
+│   ├── layout.tsx          # 根布局
+│   ├── page.tsx            # 主页面
+│   └── globals.css         # 全局样式
+├── components/
+│   ├── dashboard/          # 仪表板组件
+│   │   ├── header.tsx      # 头部导航
+│   │   ├── stat-card.tsx   # 统计卡片
+│   │   ├── chart-card.tsx  # 图表卡片
+│   │   └── activity-feed.tsx # 活动动态
+│   └── ui/                 # UI 基础组件
+│       ├── card.tsx        # 卡片组件
+│       ├── button.tsx      # 按钮组件
+│       └── badge.tsx       # 徽章组件
+└── lib/
+    └── utils.ts            # 工具函数
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 主要功能
 
-## Learn More
+### 1. 统计卡片
+- 4 个关键指标卡片（销售额、用户数、订单数、系统性能）
+- 渐变背景和图标
+- 悬停动画效果
+- 数据变化趋势显示
 
-To learn more about Next.js, take a look at the following resources:
+### 2. 数据图表
+- **面积图**: 月度销售趋势
+- **柱状图**: 周收入统计
+- **折线图**: 用户增长趋势和实时流量
+- **饼图**: 销售分类占比
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 3. 实时动态
+- 活动动态列表
+- 不同类型的状态徽章
+- 时间戳显示
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 4. 响应式布局
+- 移动端友好的网格布局
+- 自适应卡片排列
+- 优化的触摸交互
 
-## Deploy on Vercel
+## 🎭 动画效果
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- 页面加载时的淡入动画
+- 卡片悬停时的缩放效果
+- 列表项的渐进式出现动画
+- 流畅的过渡效果
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌈 自定义主题
+
+项目支持深色模式，会根据系统偏好自动切换。你也可以在 `globals.css` 中自定义颜色变量。
+
+## 📝 开发说明
+
+所有组件都使用 TypeScript 编写，确保类型安全。组件遵循 React 最佳实践，使用函数组件和 Hooks。
+
+## 🚀 部署
+
+项目可以轻松部署到 Vercel、Netlify 或其他支持 Next.js 的平台。
+
+```bash
+# 构建项目
+npm run build
+
+# 部署到 Vercel
+vercel
+```
+
+## 📄 许可证
+
+MIT
+
+---
+
+**享受编码的乐趣！** 🎉
